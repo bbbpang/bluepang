@@ -7,16 +7,49 @@
   <meta name="description" content="Notes on life, music, films, and everything in between." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css" />
+  <style>
+  .week-number {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8rem;
+  }
+  .week-title-inline {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    letter-spacing: 0.04em;
+    color: #783e43;   /* 酒红，和 Week 1 同色系 */
+  }
+  .week-number .arrow {
+    margin-left: auto;
+  }
+</style>
+
 
 </head>
+
 <body>
-  
+<script src="script.js" defer></script>
+  <span class="petal"></span>
+  <span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+<span class="petal"></span>
+
   <header class="site-header">
     <a class="logo" href="#home">A Year in Between<span>✳</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
@@ -25,8 +58,9 @@
       <a href="#about">About</a>
     </nav>
   </header>
+
   <main>
-    <!-- 首页Hero区域 -->
+
     <section class="hero" id="home">
       <div class="hero-shade"></div>
       <div class="hero-content">
@@ -35,232 +69,206 @@
       </div>
     </section>
 
-<section class="section-wrap films-section" id="reflection">
+    <section class="section-wrap" id="reflection">
+      <div class="section-heading">
+        <p class="eyebrow">01 / Week Reflection</p>
+      </div>
 
-  <div class="section-heading">
-    <p class="eyebrow">01 / Week Reflection</p>
+      <div class="week-reflection-list">
+<span class="petal"></span>
+  
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 1 <span class="week-title-inline">Digital Media: A New Start</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>In Week 1, our tutor gave us an introduction to the course, including what we would learn and the activities we would complete in the following weeks. As this was one of my first classes at the university, I was still getting familiar with the campus environment and classroom atmosphere. I felt a little nervous at first, but I was also excited to start a new learning experience.</p>
+            <p>During the introduction, I began to realise that digital media is not just about using social media or digital technologies in everyday life. There are also many interesting questions about how these technologies work and how they influence our society. I am particularly interested in learning more about the relationship between digital platforms, data and users.</p>
+            <p>I hope this course will help me develop both practical skills and a more critical understanding of digital media. Although I am not sure what challenges I might face in the following weeks, I am looking forward to learning new things and applying them to my own projects.</p>
+          </div>
+        </article>
 
-    <div class="week-reflection-list">
-      <article class="week-item">
-        <h3 class="week-number" onclick="toggleWeek(this)">Week 1 <span class="arrow">›</span></h3>
-        <div class="week-divider">
-          <span class="week-dot"></span>
-          <span class="week-line"></span>
-        </div>
-        <div class="week-content">
-          <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Digital Media: A New Start</h4>
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 2 <span class="week-title-inline">Creating Websites</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>During Week 2, our tutor covered the basics of webpage building, HTML and CSS. While I have some knowledge of web development that I gained during my undergraduate study, this tutorial served as a good recap. This week I decided to use the skills I learned to create a personal website. My goal is to build a website in the form of a diary in which I would document my experiences while studying in another country.</p>
+            <p>Another thing that made me interested in building my own website was reading Gillespie (2013) article The Relevance of Algorithms. In his work, the author talks about how algorithms may affect the visibility and arrangement of information on digital platforms. This reading made me understand that digital platforms are not only neutral platforms where people publish their content. At the same time, the technical nature of digital platforms affects what kind of information users see online.</p>
+            <p>Despite the difference between the development of a website and an algorithmic platform, this reading made me more interested in the relation between technology and content presentation. Meanwhile, I plan to build this website as a diary to record all my experiences throughout one year of study abroad.</p>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Gillespie, T. (2013). The relevance of algorithms. In T. Gillespie, P. Boczkowski & K. Foot (Eds.), Media technologies: Essays on communication, materiality, and society (pp. 167–182). MIT Press.</i></p>
+          </div>
+        </article>
 
-          <p>In Week 1, our tutor gave us an introduction to the course, including what we would learn and the activities we would complete in the following weeks. As this was one of my first classes at the university, I was still getting familiar with the campus environment and classroom atmosphere. I felt a little nervous at first, but I was also excited to start a new learning experience.
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 3 <span class="week-title-inline">Web Scraping</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>In Week 3, we learned the basic concepts of web scraping. Our tutor introduced two tools: Web Scraper and Python. We started with simple tutorials and then tried some exercises by ourselves. For my practice, I chose a website containing book information and used Web Scraper to collect data such as book titles and prices. I was surprised to see how quickly the information could be organised into an Excel spreadsheet. The basic operations were easier than I expected, and I became more interested in how web scraping works.</p>
+            <p>Venturini and Rogers' (2025) reading of this week presented web scraping as one of the digital research methods and described some of the technical, legal and ethical challenges. It made me think about the difference between the possibility of collecting data and its interpretation. While it was rather easy for me to collect the book names and prices as the information was openly presented on the website, I started wondering about other information that might be missing in the dataset. So I could easily extract the prices of the books, but at the same time, I did not have any information on how and under which conditions these prices were chosen and how they might change over time.</p>
+            <p>Therefore, the use of web scraping provides some useful information; however, it does not give a complete picture. Also, the reading of this week made me reflect on the issue of responsibilities during the process of collecting the information. Before this class, I thought that the main challenge of working with the information on websites was its extraction. Currently, I understand that it is important to consider not only the opportunity to collect the data but also the necessity to collect it and possible consequences of it. Sometimes, even if the information is publicly available, there may be many questions related to privacy, consent, etc. I had not been concerned about this issue before, but now I can see why it is important for digital research.</p>
+            <p>Overall, this week has made me reconsider the way I look at online information. Previously, I saw the Internet mostly as an informative space where you can just browse the information. But now, I begin to understand how the information could be transformed into the data that could be used further. Besides, as I can see now, learning a new technological skill means not only knowing how to use the tool but also being aware of its limitations.</p>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Venturini, T., & Rogers, R. (2025). Digital Methods: A Short Introduction. Polity Press.</i></p>
+            <div class="week-img-group">
+              <img class="week-img" src="截屏2026-10-16 16.21.33.png" alt="Web scraper practice screenshot">
+              <img class="week-img" src="截屏2026-10-16 16.21.47.png" alt="Python scraping notes">
+            </div>
+          </div>
+        </article>
 
-During the introduction, I began to realise that digital media is not just about using social media or digital technologies in everyday life. There are also many interesting questions about how these technologies work and how they influence our society. I am particularly interested in learning more about the relationship between digital platforms, data and users.
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 4 <span class="week-title-inline">Data, Power, and Classification</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>In the Week 4 tutorial, we were introduced to the concept of research data. As our group chose artificial intelligence as the topic of interest, we had to narrow it to specific generative AI experiences of UK university humanities and arts students on Reddit. Having agreed on the topic, each group member collected the necessary posts, and our research team combined all collected data for further analysis and coding.</p>
+            <p>During the activity, I understood that the information shared on social media can be converted into data. By identifying different categories of attitudes and experiences and organising information in Excel, I became aware that people's opinions are not easy to categorise. Many posts included mixed opinions, making it hard to choose a category for such posts.</p>
+            <p>During data collection, we noticed that many of the Reddit posts expressed negative opinions about AI. These posts also seemed to receive more attention, which may have influenced the data we collected. Additionally, some less visible or marginalised groups may be underrepresented in our dataset. As a result, it was challenging to collect a balanced range of perspectives and avoid potential bias.</p>
+            <p>I relate my experience to the idea from D'Ignazio and Klein's (2020) What Gets Counted Counts. When reading this source, I learned about the importance of decisions regarding what to count and how they impact the visibility of particular data. While deciding which Reddit posts to use in our research, we made decisions on how to categorise our data. Initially, I believed that coding was the process of organisation of information. However, during this activity, I became aware that our decisions could also influence the result of our research. If we classified one of students' opinions as negative, we might ignore his/her positive experiences with AI. Thus, numerical categories cannot represent complicated people's opinions.</p>
+            <p>Furthermore, Crawford's (2021) discussion of data in artificial intelligence made me reflect on our research topic. Before this week, I perceived generative AI as an effective tool for completing tasks and conducting research. However, I learned that there are many broader questions related to sources of data used in AI technologies and relations of power that are involved in it. Therefore, discussing the experiences of students using AI technologies, I should also pay attention to the systems underlying the existence of these technologies.</p>
+            <p>While collecting data, we realised that many posts presented negative attitudes towards AI. Moreover, such posts received more attention on Reddit. Recalling this activity, I understood that the visibility of particular information and our selection decisions can influence the final results. The experiences of some students could not be reflected in our dataset.</p>
+            <p>Overall, this week made me aware that data is not a neutral product. First of all, social media platforms can influence the information that becomes visible. Secondly, researchers also make decisions regarding what information to collect and how to classify it. Now I understand that creating a dataset involves not only organising information in Excel but also questioning the content of our data.</p>
+            <div class="week-img-group single-img">
+              <img class="week-img" src="截屏2026-10-29 15.55.38.png" alt="Reddit AI dataset coding screenshot">
+            </div>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Crawford, K. (2021). Atlas of AI: Power, politics, and the planetary costs of artificial intelligence. Yale University Press.<br>D'Ignazio, C., & Klein, L. F. (2020). Data feminism. MIT Press.</i></p>
+          </div>
+        </article>
 
-I hope this course will help me develop both practical skills and a more critical understanding of digital media. Although I am not sure what challenges I might face in the following weeks, I am looking forward to learning new things and applying them to my own projects.
-        </div>
-      </article>
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 5 <span class="week-title-inline">Data Visualisation</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>This week, we worked further with our Reddit dataset of UK humanities and arts students' views of generative AI. The topic for the class was data visualisation. We talked about various types of data organisation and how to use different kinds of charts to present our research.</p>
+            <p>During the session, I understood that the process of data collection and visualisation is closely related to each other. When collecting the data, we need to consider what questions we will try to answer. For instance, if we aim at counting how often students mention certain words, like ChatGPT, we do not need any additional information. In case we wish to identify students' attitudes to AI, we also need to consider their comments' context. It means that the aims of our study determine what data we collect and how to present it visually.</p>
+            <p>This week's reading, Feigenbaum and Alamalhodaei (2020), Visual Data Storytelling raised my awareness regarding the importance of data interpretation and presentation. I started to see that when preparing a chart, we not only transfer the collected data from the spreadsheet to the visual image but also choose which aspects to emphasise and how to make this information understandable to other people. These aspects affect the interpretation of our results.</p>
+            <p>Our group agreed to prepare simple visualisations of our data, including pie and bar charts. Since our dataset was not big, we chose to prepare relatively simple charts, which will be easy to read. However, at times, it is difficult to find a compromise between simplification of information and its full presentation. Pie charts, for instance, allow seeing the percentage of students who have positive and negative attitudes to AI. However, this type of chart cannot provide an explanation why students think in such a way. At the same time, presenting all the information we obtained in a chart can create a mess of different aspects.</p>
+            <p>Reading this chapter raised the question about ethical issues in visualisation. Even if a chart looks attractive and logical, it does not guarantee the truthfulness of the information it provides. Our sample was small, and therefore, some students' experience might be missing. I believe that it is essential to inform about this problem and not to represent our findings as the opinions of all university students.</p>
+            <p>Overall, this week showed me that data visualisation is not only a technical skill but also a form of communication. Previously, I thought that a good chart should only be clear and eye-catching. Now, I understand that it should also be informative and accurate and give clear explanations about what it shows and what it does not show.</p>
+            <div class="week-img-group">
+              <img class="week-img" src="e56eb0e4932e171aac4388c5911e08b0.png" alt="Chart 1">
+              <img class="week-img" src="9472eec1aba9f223bdef3c8b8998649f.png" alt="Chart 2">
+              <img class="week-img" src="565336bfd4d9fc2606b02d7c69ef7ba3.png" alt="Chart 3">
+              <img class="week-img" src="3f957da1931df3207e9724ef76abb8d9.jpg" alt="Chart 4">
+              <img class="week-img" src="180d863fcd36c6019fcf19bdf93d2db9.jpg" alt="Chart 5" style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto;">
+            </div>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Feigenbaum, A., & Alamalhodaei, A. (2020). Visual data storytelling. In J. Gray & L. Bounegru (Eds.), The data journalism handbook (2nd ed., pp. 265–278). O’Reilly Media.</i></p>
+          </div>
+        </article>
 
-      <article class="week-item">
-        <h3 class="week-number" onclick="toggleWeek(this)">Week 2 <span class="arrow">›</span></h3>
-        <div class="week-divider">
-          <span class="week-dot"></span>
-          <span class="week-line"></span>
-        </div>
-        <div class="week-content">
-          <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Creating Websites</h4>
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 6 <span class="week-title-inline">Identity, Algorithmic Identity, and Representation</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>Week 6 was devoted to the exploration of the connection between algorithms, data, and identity. In the workshop, we selected Douyin as our social media platform and tried to find out how data about our online actions can be gathered and used to categorise us. This raised the question of the amount of information that social media platforms may have about their users.</p>
+            <p>As for the practical task, we examined 32 Douyin accounts and classified their 15 last posts according to the 13 categories provided by Sumpter (2018). We noted the outcomes of our analysis in the Excel table, including such categories as friends, lifestyle, and music, sport, film. First of all, I found this task relatively easy; however, later, I realized that some posts can belong to several categories, e.g. if a person shares a video where she or he spends some time with friends, this post may be considered both friends and lifestyle. But we should classify each post to just one of the mentioned categories. Thus, I got convinced that these categories cannot reflect the content of the posts entirely.</p>
+            <p>The book "We Are Data" by Cheney-Lippold (2017) has contributed to my understanding of algorithmic identity. Now, I know that the platforms can build identities of their users depending on their online activity; however, it is possible that such an identity will differ from real-life identity. The fact that we also had to construct the identity of some people basing on limited information made me understand this concept better.</p>
+            <p>I also got convinced in the limitations of the approach used by Sumpter (2018) while analysing the content of Douyin posts. Even though the division of posts into certain categories helped us organize our data and find any patterns, it was impossible to describe completely some posts using the suggested categories. Besides, it became clear that the 13 categories did not always reflect various ways of expression.</p>
+            <p>Thus, this week's workshop changed my attitude to social media data. Before this experience, I saw only entertainment in the posts, but now I understand that they may be regarded as information about the identity of someone. But people's life online cannot give all the information about them.</p>
+            <div class="week-img-group">
+              <img class="week-img" src="截屏2026-11-07 08.50.18.png" alt="说明">
+            </div>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Cheney-Lippold, J. (2017). We Are Data: Algorithms and the Making of Our Digital Selves. New York University Press.<br>Sumpter, D. (2018). Outnumbered: From Facebook and Google to Fake News and Filter-bubbles – The Algorithms That Control Our Lives. Bloomsbury Press.</i></p>
+          </div>
+        </article>
 
-          <p>During Week 2, our tutor covered the basics of webpage building, HTML and CSS. While I have some knowledge of web development that I gained during my undergraduate study, this tutorial served as a good recap. This week I decided to use the skills I learned to create a personal website. My goal is to build a website in the form of a diary in which I would document my experiences while studying in another country.</p>
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 8 <span class="week-title-inline">Digital Ecologies in Practice</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>This week, we explored how sensory experiences can help us understand the relationship between humans, objects, technology and their surroundings. For my practical task, I chose to explore the everyday sounds in my room.</p>
+            <p>I recorded three sounds: opening the door, typing on my keyboard and moving my duvet. I then created a sensory map and combined the recordings into a sonic collage. These are sounds that I hear almost every day but rarely pay attention to. Focusing on them made me more aware of the different rhythms and textures of my surroundings.</p>
+            <p>D’Ignazio and Klein’s (2020) concept of data visceralisation helped me understand that data can be experienced physically and emotionally rather than simply presented visually. Actor-Network Theory also encouraged me to consider how everyday experiences are shaped by interactions between humans and non-human actors, such as doors, keyboards and fabric.</p>
+            <p>However, audio recordings cannot fully reproduce my sensory experience. For example, the sound of my duvet cannot directly communicate its softness or warmth. The way the recordings are selected and edited also influences how others experience my room.</p>
+            <p>Overall, this task made me realise that even a familiar space can be understood differently through sound. Digital tools allow us to share sensory experiences, but they also reshape those experiences.</p>
+            <div class="week-img-group single-img">
+              <img class="week-img" src="83eda714-5d08-4134-b9e8-e0cbefb77479.jpg" alt="Week 8 visualisation">
+            </div>
+            <div class="audio-wrap">
+              <audio controls>
+                <source src="Everyday_Sounds_in_My_Room.mp3" type="audio/mpeg">
+                Your browser does not support the audio file.
+              
+            </div>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>D’Ignazio, C. and Klein, L.F. 2020. Data feminism. Cambridge, MA: MIT Press.<br>Latour, B. 2005. Reassembling the social: an introduction to actor-network-theory. Oxford: Oxford University Press.</i></p>
+          </div>
+        </article>
 
-          <p>Another thing that made me interested in building my own website was reading Gillespie (2013) article The Relevance of Algorithms. In his work, the author talks about how algorithms may affect the visibility and arrangement of information on digital platforms. This reading made me understand that digital platforms are not only neutral platforms where people publish their content. At the same time, the technical nature of digital platforms affects what kind of information users see online.</p>
-
-<p>Despite the difference between the development of a website and an algorithmic platform, this reading made me more interested in the relation between technology and content presentation. Meanwhile, I plan to build this website as a diary to record all my experiences throughout one year of study abroad.</p>
-       <p style="font-family:'Playfair Display',Georgia,serif;font-size:1.8rem;font-style:italic;font-weight:700;letter-spacing:0.06em;color:#1a1a1a;margin-top:2.2rem;margin-bottom:1rem;padding-bottom:8px;border-bottom:1px solid #d3d3cd;">Reference</p>
-<p style="color:#444;line-height:1.75;padding-left:22px;">
-  <i>Gillespie, T. (2013). The relevance of algorithms. In T. Gillespie, P. Boczkowski & K. Foot (Eds.), Media technologies: Essays on communication, materiality, and society (pp. 167–182). MIT Press.</i>
-</p>
-
-</div>
-      </article>
-
-      <article class="week-item">
-  <h3 class="week-number" onclick="toggleWeek(this)">Week 3 <span class="arrow">›</span></h3>
-  <div class="week-divider">
-    <span class="week-dot"></span>
-    <span class="week-line"></span>
-  </div>
-  <div class="week-content">
-   <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Web Scraping</h4>
-
-    <p>In Week 3, we learned the basic concepts of web scraping. Our tutor introduced two tools: Web Scraper and Python. We started with simple tutorials and then tried some exercises by ourselves. For my practice, I chose a website containing book information and used Web Scraper to collect data such as book titles and prices. I was surprised to see how quickly the information could be organised into an Excel spreadsheet. The basic operations were easier than I expected, and I became more interested in how web scraping works.</p>
-
-<p>Venturini and Rogers' (2025) reading of this week presented web scraping as one of the digital research methods and described some of the technical, legal and ethical challenges. It made me think about the difference between the possibility of collecting data and its interpretation. While it was rather easy for me to collect the book names and prices as the information was openly presented on the website, I started wondering about other information that might be missing in the dataset. So I could easily extract the prices of the books, but at the same time, I did not have any information on how and under which conditions these prices were chosen and how they might change over time.</p>
-   <p>Therefore, the use of web scraping provides some useful information; however, it does not give a complete picture. Also, the reading of this week made me reflect on the issue of responsibilities during the process of collecting the information. Before this class, I thought that the main challenge of working with the information on websites was its extraction. Currently, I understand that it is important to consider not only the opportunity to collect the data but also the necessity to collect it and possible consequences of it. Sometimes, even if the information is publicly available, there may be many questions related to privacy, consent, etc. I had not been concerned about this issue before, but now I can see why it is important for digital research.</p>
-   <p>Overall, this week has made me reconsider the way I look at online information. Previously, I saw the Internet mostly as an informative space where you can just browse the information. But now, I begin to understand how the information could be transformed into the data that could be used further. Besides, as I can see now, learning a new technological skill means not only knowing how to use the tool but also being aware of its limitations.</p>
-   <p style="font-family:'Playfair Display',Georgia,serif;font-size:1.8rem;font-style:italic;font-weight:700;letter-spacing:0.06em;color:#1a1a1a;margin-top:2.2rem;margin-bottom:1rem;padding-bottom:8px;border-bottom:1px solid #d3d3cd;">Reference</p>
-<p style="color:#444;line-height:1.75;padding-left:22px;">
-  <i>Venturini, T., & Rogers, R. (2025). Digital Methods: A Short Introduction. Polity Press.</i>
-</p>
-
-   <div class="week-img-group">
-  <img class="week-img" src="截屏2026-10-16 16.21.33.png" alt="Web scraper practice screenshot">
-  <img class="week-img" src="截屏2026-10-16 16.21.47.png" alt="Python scraping notes">
-</div>
-
-  </div>
-</article>
-
+        <article class="week-item">
+          <h3 class="week-number" onclick="toggleWeek(this)">Week 9 <span class="week-title-inline">Senses and Sensing</span> <span class="arrow">›</span></h3>
+          <div class="week-divider">
+            <span class="week-dot"></span>
+            <span class="week-line"></span>
+          </div>
+          <div class="week-content">
+            <p>In Week 9, we explored the relationship between humans, plants and technology through a practical activity. During the workshop, we went outside and used electronic components to connect tree leaves and roots. We also connected the plants to our fingers, making our bodies part of the circuit.</p>
+            <p>At first, the LED did not light up when we connected the tree roots to our bodies. After checking the connections, we realised that a wire was missing. Once we added the wire to complete the circuit, the LED lit up. I found this process interesting because even a small missing component could affect the entire interaction.</p>
+            <p>Gabrys (2018) discusses sensing through the perspective of lichens, encouraging us to move beyond a human-centred understanding of sensing. Looking back at our experiment, I realised that the lighting of the LED depended on the connections between our bodies, plants, wires and other electronic components. No single element could produce this result independently.</p>
+            <p>However, although plants participated in the circuit, we were still the ones who designed it and interpreted the results. This made me question whether we were genuinely exploring the plant's perspective or simply understanding it through human-designed technology.</p>
+            <p>This workshop helped me recognise how closely technology, human bodies and natural environments can be connected, even in a relatively simple experiment.</p>
+            <div class="week-media-pair">
+              <img src="971ff0baccc54a3a03367f5e9fb87326.jpg" alt="Week 9 experiment">
+              <video controls>
+                <source src="4b55deda2bd8c464590855bcaed10ab4.mp4" type="video/mp4">
+                
+              </video>
+            </div>
+            <p class="ref-title">Reference</p>
+            <p class="ref-text"><i>Gabrys, J. 2018. Sensing lichens: from ecological microcosms to environmental subjects. Third Text. 32(2–3), pp.350–367.</i></p>
+          </div>
+        </article>
 <article class="week-item">
-  <h3 class="week-number" onclick="toggleWeek(this)">Week 4 <span class="arrow">›</span></h3>
+  <h3 class="week-number" onclick="toggleWeek(this)">Week 10 <span class="week-title-inline">Interactive Narratives</span> <span class="arrow">›</span></h3>
   <div class="week-divider">
     <span class="week-dot"></span>
     <span class="week-line"></span>
   </div>
   <div class="week-content">
-    <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Data, Power, and Classification</h4>
+    <p>In Week 10, we explored interactive and nonlinear storytelling through Twine. During the workshop, we explored an interactive story called Who Stole My Bone? before developing our own story, A Leaf's Choice.</p>
+    <p>Our story follows the journey of a leaf through four seasons, exploring themes of change, home and belonging. We created ten passages, allowing readers to choose whether the leaf travels to a city, a river or a forest, and whether it eventually returns home or finds a new place to belong. We also designed different visual styles for each season to create different emotional atmospheres.</p>
+    <p>After the workshop, we further developed the visual presentation of our story. We used different watercolour illustrations for each scene and adopted a picturebook-style layout, placing illustrations on the left and text on the right. We also added a homepage and options to restart the story, allowing readers to explore different pathways. This process made me realise that visual design and navigation can influence how readers experience a narrative.</p>
+    <p>Aarseth's (1997) concept of ergodic literature helped me understand how interactive narratives require readers to actively participate in the development of a story. However, while designing our narrative, I realised that this freedom was limited. Although readers could make their own choices, all the possible pathways and endings had already been determined by us as storytellers.</p>
+    <p>Writing from the perspective of a leaf also encouraged me to imagine the world beyond human experiences. However, our story still gave the leaf human emotions, such as loneliness and curiosity. This made me question whether we can genuinely represent a non-human perspective without relying on our own experiences.
 
-    <p>In the Week 4 tutorial, we were introduced to the concept of research data. As our group chose artificial intelligence as the topic of interest, we had to narrow it to specific generative AI experiences of UK university humanities and arts students on Reddit. Having agreed on the topic, each group member collected the necessary posts, and our research team combined all collected data for further analysis and coding.</p>
-
-    <p>During the activity, I understood that the information shared on social media can be converted into data. By identifying different categories of attitudes and experiences and organising information in Excel, I became aware that people's opinions are not easy to categorise. Many posts included mixed opinions, making it hard to choose a category for such posts.</p>
-
-    <p>During data collection, we noticed that many of the Reddit posts expressed negative opinions about AI. These posts also seemed to receive more attention, which may have influenced the data we collected.
-Additionally, some less visible or marginalised groups may be underrepresented in our dataset. As a result, it was challenging to collect a balanced range of perspectives and avoid potential bias.</p>
-
-    <p>I relate my experience to the idea from D'Ignazio and Klein's (2020) What Gets Counted Counts. When reading this source, I learned about the importance of decisions regarding what to count and how they impact the visibility of particular data. While deciding which Reddit posts to use in our research, we made decisions on how to categorise our data. Initially, I believed that coding was the process of organisation of information. However, during this activity, I became aware that our decisions could also influence the result of our research. If we classified one of students' opinions as negative, we might ignore his/her positive experiences with AI. Thus, numerical categories cannot represent complicated people's opinions.</p>
-<p>Furthermore, Crawford's (2021) discussion of data in artificial intelligence made me reflect on our research topic. Before this week, I perceived generative AI as an effective tool for completing tasks and conducting research. However, I learned that there are many broader questions related to sources of data used in AI technologies and relations of power that are involved in it. Therefore, discussing the experiences of students using AI technologies, I should also pay attention to the systems underlying the existence of these technologies.</p>
-    <p>While collecting data, we realised that many posts presented negative attitudes towards AI. Moreover, such posts received more attention on Reddit. Recalling this activity, I understood that the visibility of particular information and our selection decisions can influence the final results. The experiences of some students could not be reflected in our dataset.</p>
-<p>Overall, this week made me aware that data is not a neutral product. First of all, social media platforms can influence the information that becomes visible. Secondly, researchers also make decisions regarding what information to collect and how to classify it. Now I understand that creating a dataset involves not only organising information in Excel but also questioning the content of our data.</p>
-   
-<!-- Week4单张图片 -->
-<div class="week-img-group single‑img">
-  <img class="week-img" src="截屏2026-10-29 15.55.38.png" alt="Reddit AI dataset coding screenshot">
-</div>
-<p style="font-family:'Playfair Display',Georgia,serif;font-size:1.8rem;font-style:italic;font-weight:700;letter-spacing:0.06em;color:#1a1a1a;margin-top:2.2rem;margin-bottom:1rem;padding-bottom:8px;border-bottom:1px solid #d3d3cd;">Reference</p>
-<p style="color:#444;line-height:1.75;padding-left:22px;">
-  <i>Crawford, K. (2021). Atlas of AI: Power, politics, and the planetary costs of artificial intelligence. Yale University Press.<br>
-  D'Ignazio, C., & Klein, L. F. (2020). Data feminism. MIT Press.</i>
+This workshop helped me understand that digital storytelling is not simply about writing a story, but also about designing how readers experience, navigate and interpret it.</p>
+<p class="twine-link-wrap">
+  <a class="twine-link" href="A Leafs Choice.html" target="_blank">
+    View our Twine story: A Leaf's Choice
+  </a>
 </p>
-
-  </div>
-</article>
-
-<article class="week-item">
-  <h3 class="week-number" onclick="toggleWeek(this)">Week 5 <span class="arrow">›</span></h3>
-  <div class="week-divider">
-    <span class="week-dot"></span>
-    <span class="week-line"></span>
-  </div>
-  <div class="week-content">
-    <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Data Visualisation</h4>
-
-    <p>This week, we worked further with our Reddit dataset of UK humanities and arts students' views of generative AI. The topic for the class was data visualisation. We talked about various types of data organisation and how to use different kinds of charts to present our research.
-
-During the session, I understood that the process of data collection and visualisation is closely related to each other. When collecting the data, we need to consider what questions we will try to answer. For instance, if we aim at counting how often students mention certain words, like ChatGPT, we do not need any additional information. In case we wish to identify students' attitudes to AI, we also need to consider their comments' context. It means that the aims of our study determine what data we collect and how to present it visually.</p>
-
-    <p>his week's reading, Feigenbaum and Alamalhodaei (2020), Visual Data Storytelling raised my awareness regarding the importance of data interpretation and presentation. I started to see that when preparing a chart, we not only transfer the collected data from the spreadsheet to the visual image but also choose which aspects to emphasise and how to make this information understandable to other people. These aspects affect the interpretation of our results.</p>
-
-    <p>Our group agreed to prepare simple visualisations of our data, including pie and bar charts. Since our dataset was not big, we chose to prepare relatively simple charts, which will be easy to read. However, at times, it is difficult to find a compromise between simplification of information and its full presentation. Pie charts, for instance, allow seeing the percentage of students who have positive and negative attitudes to AI. However, this type of chart cannot provide an explanation why students think in such a way. At the same time, presenting all the information we obtained in a chart can create a mess of different aspects.</p>
-
-    <p>Reading this chapter raised the question about ethical issues in visualisation. Even if a chart looks attractive and logical, it does not guarantee the truthfulness of the information it provides. Our sample was small, and therefore, some students' experience might be missing. I believe that it is essential to inform about this problem and not to represent our findings as the opinions of all university students.</p>
-
-  <p>Overall, this week showed me that data visualisation is not only a technical skill but also a form of communication. Previously, I thought that a good chart should only be clear and eye-catching. Now, I understand that it should also be informative and accurate and give clear explanations about what it shows and what it does not show.</p>
-    <div class="week-img-group">
-      <img class="week-img" src="e56eb0e4932e171aac4388c5911e08b0.png" alt="Chart 1">
-      <img class="week-img" src="9472eec1aba9f223bdef3c8b8998649f.png" alt="Chart 2">
-      <img class="week-img" src="565336bfd4d9fc2606b02d7c69ef7ba3.png" alt="Chart 3">
-      <img class="week-img" src="3f957da1931df3207e9724ef76abb8d9.jpg" alt="Chart 4">
-      <img class="week-img" src="180d863fcd36c6019fcf19bdf93d2db9.jpg" alt="Chart 5" style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto;">
-    </div>
-  <p style="font-family:'Playfair Display',Georgia,serif;font-size:1.8rem;font-style:italic;font-weight:700;letter-spacing:0.06em;color:#1a1a1a;margin-top:2.2rem;margin-bottom:1rem;padding-bottom:8px;border-bottom:1px solid #d3d3cd;">Reference</p>
-<p style="color:#444;line-height:1.75;padding-left:22px;">
-  <i>Feigenbaum, A., & Alamalhodaei, A. (2020). Visual data storytelling. In J. Gray & L. Bounegru (Eds.), The data journalism handbook (2nd ed., pp. 265–278). O’Reilly Media.</i>
-</p>
-
-  </div>
-</article>
-<article class="week-item">
-  <h3 class="week-number" onclick="toggleWeek(this)">Week 6 <span class="arrow">›</span></h3>
-  <div class="week-divider">
-    <span class="week-dot"></span>
-    <span class="week-line"></span>
-  </div>
-  <div class="week-content">
-    <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Identity, Algorithmic Identity, and Representation</h4>
-    <!-- 这里放你Week6的文字、图片代码 -->
-    <p>Week 6 was devoted to the exploration of the connection between algorithms, data, and identity. In the workshop, we selected Douyin as our social media platform and tried to find out how data about our online actions can be gathered and used to categorise us. This raised the question of the amount of information that social media platforms may have about their users.</p>
-
-    <p>As for the practical task, we examined 32 Douyin accounts and classified their 15 last posts according to the 13 categories provided by Sumpter (2018). We noted the outcomes of our analysis in the Excel table, including such categories as friends, lifestyle, and music, sport, film. First of all, I found this task relatively easy; however, later, I realized that some posts can belong to several categories, e.g. if a person shares a video where she or he spends some time with friends, this post may be considered both friends and lifestyle. But we should classify each post to just one of the mentioned categories. Thus, I got convinced that these categories cannot reflect the content of the posts entirely.</p>
-
-    <p>The book "We Are Data" by Cheney-Lippold (2017) has contributed to my understanding of algorithmic identity. Now, I know that the platforms can build identities of their users depending on their online activity; however, it is possible that such an identity will differ from real-life identity. The fact that we also had to construct the identity of some people basing on limited information made me understand this concept better.</p>
-
-    <p>I also got convinced in the limitations of the approach used by Sumpter (2018) while analysing the content of Douyin posts. Even though the division of posts into certain categories helped us organize our data and find any patterns, it was impossible to describe completely some posts using the suggested categories. Besides, it became clear that the 13 categories did not always reflect various ways of expression.</p>
-
-    <p>Thus, this week's workshop changed my attitude to social media data. Before this experience, I saw only entertainment in the posts, but now I understand that they may be regarded as information about the identity of someone. But people's life online cannot give all the information about them.</p>
-   
-    <!-- 如果要加图片，就和前面week3/4/5一样用 week-img-group -->
-    <div class="week-img-group">
-        <img class="week-img" src="截屏2026-11-07 08.50.18.png" alt="说明">
-    </div>
-   <p class="ref-title">Reference</p>
-    <p class="ref-text">
-      <i>Cheney-Lippold, J. (2017). We Are Data: Algorithms and the Making of Our Digital Selves. New York University Press.<br>
-      Sumpter, D. (2018). Outnumbered: From Facebook and Google to Fake News and Filter-bubbles – The Algorithms That Control Our Lives. Bloomsbury Press.</i>
-    </p>
-  </div>
- <article class="week-item">
-  <h3 class="week-number" onclick="toggleWeek(this)">Week 8 <span class="arrow">›</span></h3>
-  <div class="week-divider">
-    <span class="week-dot"></span>
-    <span class="week-line"></span>
-  </div>
-  <div class="week-content">
-    <h4 style="font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;font-style:italic;letter-spacing:0.04em;color:#222;margin-bottom:1.2rem;">Digital Ecologies in Practice</h4>
-
-    <p>
-      This week, we explored how sensory experiences can help us understand the relationship between humans, objects, technology and their surroundings. For my practical task, I chose to explore the everyday sounds in my room.</p>
-
-<p>I recorded three sounds: opening the door, typing on my keyboard and moving my duvet. I then created a sensory map and combined the recordings into a sonic collage. These are sounds that I hear almost every day but rarely pay attention to. Focusing on them made me more aware of the different rhythms and textures of my surroundings.</p>
-
-<p>D’Ignazio and Klein’s (2020) concept of data visceralisation helped me understand that data can be experienced physically and emotionally rather than simply presented visually. Actor-Network Theory also encouraged me to consider how everyday experiences are shaped by interactions between humans and non-human actors, such as doors, keyboards and fabric.</p>
-
-<p>However, audio recordings cannot fully reproduce my sensory experience. For example, the sound of my duvet cannot directly communicate its softness or warmth. The way the recordings are selected and edited also influences how others experience my room.
-</p>
-<p>Overall, this task made me realise that even a familiar space can be understood differently through sound. Digital tools allow us to share sensory experiences, but they also reshape those experiences.</p>
-    
-
-    <!-- 单张图片，和你前面week4、week6图片样式完全一致 -->
-    <div class="week-img-group single‑img">
-      <img class="week-img" src="83eda714-5d08-4134-b9e8-e0cbefb77479.jpg" alt="Week 8 visualisation">
-    </div>
-
-    <!-- 音频播放器，放在图片下方，宽度自适应，不破坏原有排版 -->
-    <div style="margin:1.4rem 0;">
-      <audio controls style="width:100%;">
-        <source src="Everyday_Sounds_in_My_Room.mp3" type="audio/mpeg">
-        Your browser does not support this audio file.
-      
-    </div>
 
     <p class="ref-title">Reference</p>
-    <p class="ref-text">
-      <i>D’Ignazio, C. and Klein, L.F. 2020. Data feminism. Cambridge, MA: MIT Press.
-
-Latour, B. 2005. 
-<p>Reassembling the social: an introduction to actor-network-theory. Oxford: Oxford University Press.</p></i>
-    </p>
+    <p class="ref-text"><i>Aarseth, E.J. 1997. Cybertext: Perspectives on Ergodic Literature. Baltimore: Johns Hopkins University Press.</i></p>
   </div>
 </article>
 
+      </div>
+    </section>
 
-</article>
-
-
-
-
-    </div>
-  </div>
-</section>
-
-
-
-    <!-- About板块 -->
     <section class="about-section" id="about">
       <div class="about-image">
         <img src="f7b3bbdf94c898e3667bc35792978ca8.jpg" alt="My portrait taken in Leeds">
@@ -269,9 +277,10 @@ Latour, B. 2005.
         <p class="eyebrow">02 / The person behind the pages</p>
         <h2>A year, kept<br><em>in little pieces.</em></h2>
         <p>Hi, I'm the person behind these pages. I enjoy singing, dancing and playing the piano. I am studying abroad in the UK for one year. I hope to make the most of this experience and complete my overseas study successfully.</p>
-        <p>This website serves as my personal time-capsule for all precious moments along the journey.</p>
+        
       </div>
     </section>
+
   </main>
 
   <footer>
@@ -284,13 +293,14 @@ Latour, B. 2005.
       const content = el.nextElementSibling.nextElementSibling;
       content.classList.toggle('open');
       const arrow = el.querySelector('.arrow');
-      if(content.classList.contains('open')){
+      if (content.classList.contains('open')) {
         arrow.style.transform = 'rotate(90deg)';
-      }else{
+      } else {
         arrow.style.transform = 'rotate(0deg)';
       }
     }
   </script>
+
 </body>
 </html>
 
